@@ -15,7 +15,7 @@ It's a one-pager. Everything you see lives in `index.html`:
 Around it:
 
 - `css/` — base styles, layout, media queries and fonts.
-- `js/` — vintage jQuery for smooth scrolling and modals. It works; we don't touch it.
+- `js/` — jQuery and a few small plugins for smooth scrolling and modals.
 - `images/` — profile picture, background and project screenshots.
 
 No bundler, no `node_modules`, no 47 dependencies. Just files a browser understands.
