@@ -1,19 +1,17 @@
 <!DOCTYPE html>
-<!--[if lt IE 8 ]><html class="no-js ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="no-js ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 8)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
 
    <!--- Basic Page Needs
    ================================================== -->
    <meta charset="utf-8">
-	<title>Personal Page @ igarciadelamo</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
+   <title>Isidro Garc&iacute;a del Amo &mdash; Software Engineer</title>
+   <meta name="description" content="Software engineer in Madrid focused on performance, software quality and distributed teams. Experience, projects and contact.">
+   <meta name="author" content="Isidro Garc&iacute;a del Amo">
 
    <!-- Mobile Specific Metas
    ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- CSS
     ================================================== -->
@@ -24,17 +22,19 @@
 
    <!-- Favicons
 	================================================== -->
-	<link rel="shortcut icon" href="favicon.png" >
+	<link rel="icon" type="image/png" href="favicon.png">
 
 </head>
 
 <body>
 
+   <a class="skip-link" href="#about">Skip to content</a>
+
    <!-- Header
    ================================================== -->
    <header id="home">
 
-      <nav id="nav-wrap">
+      <nav id="nav-wrap" aria-label="Main">
 
          <a class="mobile-btn" href="#nav-wrap" title="Show navigation">Show navigation</a>
 	      <a class="mobile-btn" href="#" title="Hide navigation">Hide navigation</a>
@@ -52,22 +52,21 @@
       <div class="row banner">
          <div class="banner-text">
             <h1 class="responsive-headline">Hi! I'm Isidro Garc&iacute;a.</h1>
-            <h3>I work as software engineer focused on performance improvement and software quality. Let's <a class="smoothscroll" href="#about">start scrolling</a>
-            and learn more <a class="smoothscroll" href="#about">about me</a>.</h3>
+            <p class="banner-text-lead">I work as software engineer focused on performance improvement and software quality. Let's <a class="smoothscroll" href="#about">start scrolling</a>
+            and learn more <a class="smoothscroll" href="#about">about me</a>.</p>
             <hr />
             <ul class="social">
-               <li><a href="https://twitter.com/igarciadelamo"><i class="fa fa-twitter"></i></a></li>
-               <li><a href="https://www.linkedin.com/in/igarciadelamo"><i class="fa fa-linkedin"></i></a></li>
-               <li><a href="https://github.com/igarciadelamo"><i class="fa fa-github"></i></a></li>
-               <li><a href="skype:igarciadelamo?call"><i class="fa fa-skype"></i></a></li>
-               <li><a href="mailto:isidro.garcia@gmail.com"><i class="fa fa-pencil"></i></a></li>
+               <li><a href="https://twitter.com/igarciadelamo" aria-label="Twitter" rel="me"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+               <li><a href="https://www.linkedin.com/in/igarciadelamo" aria-label="LinkedIn" rel="me"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+               <li><a href="https://github.com/igarciadelamo" aria-label="GitHub" rel="me"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+               <li><a href="mailto:isidro.garcia@gmail.com" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
 
             </ul>
          </div>
       </div>
 
       <p class="scrolldown">
-         <a class="smoothscroll" href="#about"><i class="fa fa-arrow-down"></i></a>
+         <a class="smoothscroll" href="#about" aria-label="Scroll to About"><i class="fa fa-arrow-down" aria-hidden="true"></i></a>
       </p>
 
    </header> <!-- Header End -->
@@ -75,13 +74,13 @@
 
    <!-- About Section
    ================================================== -->
-   <section id="about">
+   <section id="about" tabindex="-1">
 
       <div class="row">
 
          <div class="three columns">
 
-            <img class="profile-pic"  src="images/profilepic.jpg" alt="" />
+            <img class="profile-pic" src="images/profilepic.jpg" alt="Isidro Garc&iacute;a del Amo" />
 
          </div>
 
@@ -117,7 +116,7 @@
       <div class="row education">
 
          <div class="three columns header-col">
-            <h1><span>Education</span></h1>
+            <h2><span>Education</span></h2>
          </div>
 
          <div class="nine columns main-col">
@@ -154,7 +153,7 @@
       <div class="row work">
 
          <div class="three columns header-col">
-            <h1><span>Work</span></h1>
+            <h2><span>Work</span></h2>
          </div>
 
          <div class="nine columns main-col">
@@ -279,7 +278,7 @@
 
          <div class="twelve columns collapsed">
 
-            <h1>Check Out Some of My Works.</h1>
+            <h2>Check Out Some of My Works.</h2>
 
             <!-- portfolio-wrapper -->
             <div id="portfolio-wrapper" class="bgrid-quarters s-bgrid-thirds cf">
@@ -287,15 +286,15 @@
           	   <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-01" title="">
+                     <a href="#modal-01">
                         <img alt="" src="images/portfolio/misdatos.png">
                         <div class="overlay">
                            <div class="portfolio-item-meta">
-          					      <h5>My Data</h5>
+                              <h3>My Data</h3>
                               <p>Android</p>
           					   </div>
                         </div>
-                        <div class="link-icon"><i class="fa fa-plus"></i></div>
+                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
                      </a>
 
                   </div>
@@ -304,15 +303,15 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-02" title="">
+                     <a href="#modal-02">
                         <img alt="" src="images/portfolio/bird.png">
                         <div class="overlay">
                            <div class="portfolio-item-meta">
-          					      <h5>Twitbot for Reminders</h5>
+                              <h3>Twitbot for Reminders</h3>
                               <p>Python</p>
           					   </div>
                         </div>
-                        <div class="link-icon"><i class="fa fa-plus"></i></div>
+                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
                      </a>
 
                   </div>
@@ -321,15 +320,15 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-03" title="">
+                     <a href="#modal-03">
                         <img alt="" src="images/portfolio/cupido.jpeg">
                         <div class="overlay">
                            <div class="portfolio-item-meta">
-          					      <h5>TelegramBot for Valentine's Day</h5>
+                              <h3>TelegramBot for Valentine's Day</h3>
                               <p>Python</p>
           					   </div>
                         </div>
-                        <div class="link-icon"><i class="fa fa-plus"></i></div>
+                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
                      </a>
 
                   </div>
@@ -338,15 +337,15 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-04" title="">
+                     <a href="#modal-04">
                         <img alt="" src="images/portfolio/girl.jpg">
                         <div class="overlay">
                            <div class="portfolio-item-meta">
-          					      <h5>Patient File</h5>
+                              <h3>Patient File</h3>
                               <p>React, Typescript</p>
           					   </div>
                         </div>
-                        <div class="link-icon"><i class="fa fa-plus"></i></div>
+                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
                      </a>
 
                   </div>
@@ -362,67 +361,67 @@
 
          <div id="modal-01" class="popup-modal mfp-hide">
 
-		      <img class="scale-with-grid" src="images/portfolio/modal-misdatos.png" alt="" />
+		      <img class="scale-with-grid" src="images/portfolio/modal-misdatos.png" alt="My Data app screenshot" />
 
 		      <div class="description-box">
-			      <h4>My Data</h4>
+			      <h3>My Data</h3>
 			      <p><del>In production.</del> Discontinued. Android application to manage private information. All your data will be stored encrypted in the database of your device so you are the only one who can access them. Keep your private information secure!</p>
-               <span class="categories"><i class="fa fa-tag"></i>Security, Android</span>
+               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Security, Android</span>
 		      </div>
 
             <div class="link-box">
-               <a href="https://github.com/igarciadelamo/mis-datos" target="_blank">Source code</a>
-		         <a class="popup-modal-dismiss">Close</a>
+               <a href="https://github.com/igarciadelamo/mis-datos" target="_blank" rel="noopener noreferrer">Source code</a>
+		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
 	      </div><!-- modal-01 End -->
 
          <div id="modal-02" class="popup-modal mfp-hide">
 
-		      <img class="scale-with-grid" src="images/portfolio/modal-bird.png" alt="" />
+		      <img class="scale-with-grid" src="images/portfolio/modal-bird.png" alt="Twitbot for Reminders screenshot" />
 
 		      <div class="description-box">
-			      <h4>Twitbot for Reminders</h4>
+			      <h3>Twitbot for Reminders</h3>
 			      <p>In production. Twitbot written in Python in order to twit preconfigured reminders. It allowed me to use Python in a personal project and the Twitter API.</p>
-               <span class="categories"><i class="fa fa-tag"></i>Twitter, Bot, Python</span>
+               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Twitter, Bot, Python</span>
 		      </div>
 
             <div class="link-box">
-               <a href="https://github.com/igarciadelamo/twitbot-reminder" target="_blank">Source code</a>
-		         <a class="popup-modal-dismiss">Close</a>
+               <a href="https://github.com/igarciadelamo/twitbot-reminder" target="_blank" rel="noopener noreferrer">Source code</a>
+		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
 	      </div><!-- modal-02 End -->
 
          <div id="modal-03" class="popup-modal mfp-hide">
 
-		      <img class="scale-with-grid" src="images/portfolio/model-cupido.jpeg" alt="" />
+		      <img class="scale-with-grid" src="images/portfolio/model-cupido.jpeg" alt="EsCupidoBot screenshot" />
 
 		      <div class="description-box">
-			      <h4>EsCupidoBot</h4>
+			      <h3>EsCupidoBot</h3>
 			      <p>In production. Telegram Bot written in Python in order to be able to send and receive anonymous messages for Valentine's Day</p>
-               <span class="categories"><i class="fa fa-tag"></i>Telegram, Bot, Python</span>
+               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Telegram, Bot, Python</span>
 		      </div>
 
             <div class="link-box">
-               <a href="https://github.com/igarciadelamo/escupidobot" target="_blank">Source code</a>
-		         <a class="popup-modal-dismiss">Close</a>
+               <a href="https://github.com/igarciadelamo/escupidobot" target="_blank" rel="noopener noreferrer">Source code</a>
+		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
 	      </div><!-- modal-03 End -->
 
          <div id="modal-04" class="popup-modal mfp-hide">
 
-		      <img class="scale-with-grid" src="images/portfolio/modal-girl.jpg" alt="" />
+		      <img class="scale-with-grid" src="images/portfolio/modal-girl.jpg" alt="Patient File screenshot" />
 
 		      <div class="description-box">
-			      <h4>Patient File</h4>
+			      <h3>Patient File</h3>
 			      <p>Developing phase. Web application to manage information about patients.</p>
-               <span class="categories"><i class="fa fa-tag"></i>React, Typescript</span>
+               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>React, Typescript</span>
 		      </div>
 
             <div class="link-box">
-		         <a class="popup-modal-dismiss">Close</a>
+		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
 	      </div><!-- modal-04 End -->
@@ -441,19 +440,17 @@
 
             <div class="two columns header-col">
 
-               <h1><span>Get In Touch.</span></h1>
+               <h2><span>Get In Touch.</span></h2>
 
             </div>
 
             <div class="ten columns">
 
-                  <p class="lead">You can get in contact with me through social media or email. I will try to reply as soon as possible to your messages!</a></p>
+                  <p class="lead">You can get in contact with me through social media or <a href="mailto:isidro.garcia@gmail.com">email</a>. I will try to reply as soon as possible to your messages!</p>
 
             </div>
 
          </div>
-
-      </div>
 
    </section> <!-- Contact Section End-->
 
@@ -467,22 +464,21 @@
          <div class="twelve columns">
 
             <ul class="social-links">
-               <li><a href="https://twitter.com/igarciadelamo"><i class="fa fa-twitter"></i></a></li>
-               <li><a href="https://www.linkedin.com/in/igarciadelamo"><i class="fa fa-linkedin"></i></a></li>
-               <li><a href="https://github.com/igarciadelamo"><i class="fa fa-github"></i></a></li>
-               <li><a href="skype:igarciadelamo?call"><i class="fa fa-skype"></i></a></li>
-               <li><a href="mailto:isidro.garcia@gmail.com"><i class="fa fa-pencil"></i></a></li>
+               <li><a href="https://twitter.com/igarciadelamo" aria-label="Twitter" rel="me"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+               <li><a href="https://www.linkedin.com/in/igarciadelamo" aria-label="LinkedIn" rel="me"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+               <li><a href="https://github.com/igarciadelamo" aria-label="GitHub" rel="me"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+               <li><a href="mailto:isidro.garcia@gmail.com" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a></li>
 
             </ul>
 
             <ul class="copyright">
                <li>&copy; 2026 - Isidro Garcia del Amo</li>
-               <li>CeeVee was the template used in the website. Design by <a href="http://www.styleshout.com/" title="Styleshout" target="_blank">Styleshout</a></li>
+               <li>CeeVee was the template used in the website. Design by <a href="https://www.styleshout.com/" title="Styleshout" target="_blank" rel="noopener noreferrer">Styleshout</a></li>
             </ul>
 
          </div>
 
-         <div id="go-top"><a class="smoothscroll" title="Back to Top" href="#home"><i class="fa fa-arrow-up"></i></a></div>
+         <div id="go-top"><a class="smoothscroll" href="#home" aria-label="Back to top"><i class="fa fa-arrow-up" aria-hidden="true"></i></a></div>
 
       </div>
 
