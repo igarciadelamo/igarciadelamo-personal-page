@@ -6,31 +6,23 @@
 =====================================================================
 
 TOC:
-a. Webfonts and Icon fonts
-b. Reset
-c. Default Styles
+a. Reset
+b. Default and Basic Styles
    1. Basic
    2. Typography
    3. Links
    4. Images
    5. Buttons
    6. Forms
-d. Grid
-e. Others
+c. Grid
+d. Others
    1. Clearing
    2. Misc
 
 =====================================================================  */
 
-/* ------------------------------------------------------------------ */
-/* a. Webfonts and Icon fonts
- ------------------------------------------------------------------ */
-
-@import url("fonts.css");
-@import url("font-awesome/css/font-awesome.min.css");
-
 /* ------------------------------------------------------------------
-/* b. Reset
+/* a. Reset
       Adapted from:
       Normalize.css - https://github.com/necolas/normalize.css/
       HTML5 Doctor Reset - html5doctor.com/html-5-reset-stylesheet/
@@ -119,7 +111,7 @@ table {
 
 
 /* ------------------------------------------------------------------ */
-/* c. Default and Basic Styles
+/* b. Default and Basic Styles
       Adapted from:
       Skeleton CSS Framework - http://www.getskeleton.com/
       Typeplate Typographic Starter Kit - http://typeplate.com/
@@ -584,7 +576,7 @@ input[type="radio"] {
 input[type="checkbox"] { display: inline; }
 
 /* ------------------------------------------------------------------ */
-/* d. Grid
+/* c. Grid
 ---------------------------------------------------------------------
    gutter = 40px.
 /* ------------------------------------------------------------------ */
@@ -764,7 +756,7 @@ properly.
 }
 
 /* ------------------------------------------------------------------ */
-/* e. Others
+/* d. Others
 /* ------------------------------------------------------------------ */
 
 /*  1. Clearing
