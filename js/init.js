@@ -37,27 +37,42 @@
 /* Highlight the current section in the navigation bar
 ------------------------------------------------------*/
 
-	var sections = $("section");
-	var navigation_links = $("#nav-wrap a");
+   var navSections = document.querySelectorAll("section[id]");
+   var navLinks = document.querySelectorAll("#nav a");
 
-	sections.waypoint({
+   function setActiveSection(id) {
+      for (var i = 0; i < navLinks.length; i++) {
+         var link = navLinks[i];
+         var item = link.parentNode;
 
-      handler: function(event, direction) {
+         if (link.getAttribute("href") === "#" + id) {
+            item.classList.add("current");
+         }
+         else {
+            item.classList.remove("current");
+         }
+      }
+   }
 
-		   var active_section;
+   function updateActiveSection() {
+      var marker = window.pageYOffset + window.innerHeight * 0.35;
+      var active = null;
 
-			active_section = $(this);
-			if (direction === "up") active_section = active_section.prev();
+      for (var i = 0; i < navSections.length; i++) {
+         var section = navSections[i];
+         var top = section.getBoundingClientRect().top + window.pageYOffset;
 
-			var active_link = $('#nav-wrap a[href="#' + active_section.attr("id") + '"]');
+         if (top <= marker) {
+            active = section;
+         }
+      }
 
-         navigation_links.parent().removeClass("current");
-			active_link.parent().addClass("current");
+      setActiveSection(active ? active.id : "home");
+   }
 
-		},
-		offset: '35%'
-
-	});
+   window.addEventListener("scroll", updateActiveSection, { passive: true });
+   window.addEventListener("resize", updateActiveSection);
+   updateActiveSection();
 
 
 /*----------------------------------------------------*/
