@@ -127,9 +127,11 @@
 	}
    #nav-wrap > a:after { top: 60%; }
 
-   /* toggle buttons */
-	#nav-wrap:not( :target ) > a:first-of-type,
-	#nav-wrap:target > a:last-of-type  {
+   /* toggle buttons: :target is the no-JS fallback, .nav-open is the JS state */
+	html:not(.js) #nav-wrap:not(:target) > .nav-open-btn,
+	html:not(.js) #nav-wrap:target > .nav-close-btn,
+	html.js #nav-wrap:not(.nav-open) > .nav-open-btn,
+	html.js #nav-wrap.nav-open > .nav-close-btn {
 	   display: block;
 	}
 
@@ -147,7 +149,8 @@
    }
 
    /* display menu panels */
-	#nav-wrap:target > ul#nav	{
+	html:not(.js) #nav-wrap:target > ul#nav,
+	html.js #nav-wrap.nav-open > ul#nav {
 	   display: block;
       padding: 30px 20px 48px 20px;
       background: #1f2024;

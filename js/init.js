@@ -118,6 +118,54 @@
     });
 
 
+/*----------------------------------------------------*/
+/*	Mobile navigation
+/*----------------------------------------------------*/
+
+   var $navWrap = $('#nav-wrap');
+   var $navOpen = $navWrap.find('.nav-open-btn');
+
+   function setMobileNav(open, focusTarget) {
+      $navWrap.toggleClass('nav-open', open);
+      $navOpen.attr('aria-expanded', open ? 'true' : 'false');
+
+      if (!open && window.location.hash === '#nav-wrap') {
+         history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+
+      if (!focusTarget) {
+         return;
+      }
+
+      if (open) {
+         $navWrap.find('ul#nav a').first().focus();
+      }
+      else {
+         $navOpen.focus();
+      }
+   }
+
+   $navWrap.on('click', '.mobile-btn', function (e) {
+      e.preventDefault();
+      setMobileNav(!$navWrap.hasClass('nav-open'), true);
+   });
+
+   $navWrap.on('click', 'ul#nav a', function () {
+      setMobileNav(false, false);
+   });
+
+   $(document).on('keyup', function (e) {
+      if (e.keyCode === 27 && $navWrap.hasClass('nav-open')) {
+         setMobileNav(false, true);
+      }
+   });
+
+   if (window.location.hash === '#nav-wrap') {
+      setMobileNav(true, false);
+   }
+
+   document.documentElement.classList.add('js');
+
 });
 
 
