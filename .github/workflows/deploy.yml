@@ -15,9 +15,7 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: production
-      url: https://www.igarciadelamo.es
+    environment: production
     steps:
       - uses: actions/checkout@v5
         with:
