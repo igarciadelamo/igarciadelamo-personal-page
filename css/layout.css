@@ -296,6 +296,19 @@ ul#nav li.current a { color: #F06000; }
    font: 15px/24px 'opensans-regular', sans-serif;
    margin-top: 6px;
 }
+#resume p,
+#resume .role-list li {
+   color: #5F6A6A;
+}
+#resume .role-list {
+   margin: 0 0 24px 20px;
+   padding: 0;
+   list-style: disc outside;
+}
+#resume .role-list li {
+   line-height: 30px;
+   margin-bottom: 6px;
+}
 
 
 /* ------------------------------------------------------------------ */
