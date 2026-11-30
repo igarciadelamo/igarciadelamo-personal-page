@@ -64,6 +64,17 @@ footer,
    color: #222 !important;
 }
 
+/* One typeface for body copy: the screen mixes sans and serif */
+#about p,
+#resume p,
+#resume li,
+#resume .info,
+#resume .date,
+#contact p,
+#contact p.lead {
+   font-family: 'opensans-regular', sans-serif !important;
+}
+
 /* Tighter copy so the CV fits the page */
 #about p,
 #resume p,
@@ -106,6 +117,12 @@ footer,
 
 #resume .info {
    margin: 4pt 0 6pt !important;
+   font-size: 10.5pt !important;
+}
+
+#resume .date {
+   font-size: 10.5pt !important;
+   line-height: 1.45 !important;
 }
 
 #resume .role-list li {
