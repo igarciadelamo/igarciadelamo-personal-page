@@ -64,13 +64,7 @@ footer,
    color: #222 !important;
 }
 
-/* One typeface for body copy: the screen mixes sans and serif */
-#about p,
-#resume p,
-#resume li,
-#resume .info,
-#resume .date,
-#contact p,
+/* The contact lead is light on screen; it prints too thin */
 #contact p.lead {
    font-family: 'opensans-regular', sans-serif !important;
 }
