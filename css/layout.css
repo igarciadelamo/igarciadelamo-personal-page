@@ -49,6 +49,10 @@ header {
    min-height: 500px;
    width: 100%;
    background: #161415 url(../images/header-background.jpg) no-repeat top center;
+   background-image: image-set(
+      url("../images/header-background.webp") type("image/webp"),
+      url("../images/header-background.jpg") type("image/jpeg")
+   );
    background-size: cover !important;
 	-webkit-background-size: cover !important;
    text-align: center;
@@ -390,6 +394,9 @@ ul#nav li.current a { color: #F06000; }
    margin-left: -15px;
    margin-top: -15px;
 }
+.portfolio-item .item-wrap picture {
+   display: block;
+}
 .portfolio-item .item-wrap img {
    vertical-align: bottom;
 }
@@ -424,6 +431,7 @@ ul#nav li.current a { color: #F06000; }
 	position: relative;
 	margin: 0 auto;
 }
+.popup-modal picture { display: block; }
 .popup-modal .description-box { padding: 12px 36px 18px 36px; }
 .popup-modal .description-box h3 {
    font: 15px/24px 'opensans-bold', sans-serif;

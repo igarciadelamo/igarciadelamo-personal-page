@@ -87,6 +87,15 @@
 
 @media only screen and (max-width: 767px) {
 
+   /* header background
+   -------------------------------------------------------------------- */
+   header {
+      background-image: image-set(
+         url("../images/header-background-640.webp") type("image/webp"),
+         url("../images/header-background.jpg") type("image/jpeg")
+      );
+   }
+
    /* mobile navigation
    -------------------------------------------------------------------- */
    #nav-wrap {
