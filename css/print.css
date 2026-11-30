@@ -1,0 +1,213 @@
+/* ==================================================================
+
+*   Ceevee Print Stylesheet
+
+*   The screen keeps the hero, the menu and the projects. Paper gets
+*   the CV: about, experience and contact.
+
+================================================================== */
+
+@page {
+   size: A4;
+   margin: 14mm 15mm;
+}
+
+html,
+body {
+   background: #fff !important;
+   color: #000 !important;
+   font-size: 10.5pt;
+   line-height: 1.45;
+   orphans: 2;
+   widows: 2;
+}
+
+/* Site chrome */
+header,
+#nav-wrap,
+.skip-link,
+.scrolldown,
+#go-top,
+#portfolio,
+.mfp-hide,
+footer,
+.fa {
+   display: none !important;
+}
+
+/* Sections */
+#about,
+#resume,
+#contact {
+   background: #fff !important;
+   color: #000 !important;
+   padding: 0 !important;
+   overflow: visible !important;
+}
+
+#about h2,
+#resume h2,
+#contact h2,
+#contact h4,
+#about p,
+#contact p {
+   color: #000 !important;
+}
+
+#about a,
+#resume a,
+#contact a,
+#resume p,
+#resume li,
+#resume .info,
+#resume .date {
+   color: #222 !important;
+}
+
+/* One typeface for body copy: the screen mixes sans and serif */
+#about p,
+#resume p,
+#resume li,
+#resume .info,
+#resume .date,
+#contact p,
+#contact p.lead {
+   font-family: 'opensans-regular', sans-serif !important;
+}
+
+/* Tighter copy so the CV fits the page */
+#about p,
+#resume p,
+#contact p,
+#contact p.lead {
+   font-size: 10.5pt !important;
+   line-height: 1.45 !important;
+   margin-bottom: 6pt !important;
+   padding-right: 0 !important;
+}
+
+/* One column on paper */
+.row {
+   width: auto !important;
+   max-width: none !important;
+   margin: 0 !important;
+}
+
+#about .columns,
+#resume .columns,
+#contact .columns {
+   float: none !important;
+   width: 100% !important;
+   padding: 0 !important;
+}
+
+#about .profile-pic { display: none !important; }
+
+#resume .header-col {
+   margin-bottom: 8pt;
+}
+
+#resume h2 {
+   margin-bottom: 6pt;
+}
+
+#resume .role-list {
+   margin: 0 0 6pt 14pt !important;
+}
+
+#resume .info {
+   margin: 4pt 0 6pt !important;
+   font-size: 10.5pt !important;
+}
+
+#resume .date {
+   font-size: 10.5pt !important;
+   line-height: 1.45 !important;
+}
+
+#resume .role-list li {
+   line-height: 1.45;
+   margin-bottom: 3pt;
+}
+
+/* Typography */
+h1, h2, h3, h4 { color: #000 !important; }
+
+/* Section headings: same size on every section */
+#about h2,
+#resume h2,
+#contact h2 {
+   display: inline-block !important;
+   font-size: 10.5pt !important;
+   line-height: 1.4 !important;
+   letter-spacing: 1.5px !important;
+   text-transform: uppercase !important;
+   margin: 0 0 6pt !important;
+   padding-bottom: 3pt !important;
+   border-bottom: 1.5pt solid #11ABB0 !important;
+}
+
+#resume h2 span {
+   border-bottom: 0 !important;
+   padding-bottom: 0 !important;
+}
+
+#resume h3 {
+   font-size: 13pt !important;
+   line-height: 1.3 !important;
+   margin-bottom: 2pt !important;
+}
+
+/* Keep entries together and start blocks on a clean line */
+.work,
+.education {
+   border-bottom: 0 !important;
+   margin-bottom: 8pt !important;
+   padding-bottom: 0 !important;
+}
+
+.work .item,
+.education .item {
+   break-inside: avoid;
+   page-break-inside: avoid;
+}
+
+h2, h3 {
+   break-after: avoid;
+   page-break-after: avoid;
+}
+
+/* Identity block, hidden on screen */
+.print-only {
+   display: block;
+   margin-bottom: 18pt;
+}
+
+.print-only h1 {
+   font-size: 20pt;
+   line-height: 1.15;
+   margin: 0 0 2pt;
+}
+
+.print-only p {
+   margin: 0;
+   font-size: 10pt;
+}
+
+.print-only a {
+   color: #222 !important;
+   text-decoration: none;
+}
+
+.print-only a::after {
+   content: none !important;
+}
+
+/* Icons are hidden, so drop their decorative glyphs and show the heading */
+#contact h2:before {
+   content: none !important;
+}
+
+#contact h2 span {
+   display: inline !important;
+}
