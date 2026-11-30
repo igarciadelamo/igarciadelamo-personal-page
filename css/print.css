@@ -67,9 +67,12 @@ footer,
 /* Tighter copy so the CV fits the page */
 #about p,
 #resume p,
-#contact p {
+#contact p,
+#contact p.lead {
+   font-size: 10.5pt !important;
    line-height: 1.45 !important;
    margin-bottom: 6pt !important;
+   padding-right: 0 !important;
 }
 
 /* One column on paper */
