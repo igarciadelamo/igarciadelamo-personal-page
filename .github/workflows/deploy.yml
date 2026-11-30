@@ -47,6 +47,29 @@ jobs:
             --exclude 'README.md' --exclude '.gitignore' \
             ./ "$SITE_DIR"/
 
+          # Fingerprint CSS/JS references with a content hash so browsers pick
+          # up new styles and scripts as soon as a deploy lands instead of
+          # serving a heuristic-cached copy.
+          python3 - "$SITE_DIR" <<'PY'
+          import hashlib
+          import pathlib
+          import re
+          import sys
+
+          site = pathlib.Path(sys.argv[1])
+          page = site / "index.html"
+          html = page.read_text()
+
+          def fingerprint(match):
+              attr, path = match.group(1), match.group(2)
+              digest = hashlib.sha256((site / path).read_bytes()).hexdigest()[:10]
+              return f'{attr}="{path}?v={digest}"'
+
+          page.write_text(
+              re.sub(r'(href|src)="((?:css|js)/[^"?]+)(?:\?[^"]*)?"', fingerprint, html)
+          )
+          PY
+
       - name: Upload files
         env:
           SSH_USER: ${{ secrets.SSH_USER }}
