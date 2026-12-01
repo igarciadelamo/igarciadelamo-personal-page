@@ -14,8 +14,6 @@
     /* header styles
    ------------------------------------------------------------------ */
    header .banner-text h1 {
-      font: 80px/1.1em 'opensans-bold', sans-serif;
-      letter-spacing: -1px;
       margin: 0 auto 12px auto;
    }
 
@@ -28,10 +26,6 @@
     /* header styles
    ------------------------------------------------------------------ */
    header .banner { padding-bottom: 12px; }
-   header .banner-text h1 {
-      font: 78px/1.1em 'opensans-bold', sans-serif;
-      letter-spacing: -1px;      
-   }
    header .banner-text .banner-text-lead {
       font: 17px/1.9em 'opensans-regular', sans-serif;
       width: 80%;
@@ -68,12 +62,7 @@
 
    /* Contact Section
    ------------------------------------------------------------------- */
-   #contact .section-head { margin-bottom: 30px; }
-   #contact .header-col h2:before {
-      font-size: 66px;
-      line-height: 66px;
-   }
-   #contact .section-head p.lead { font: 17px/33px opensans-light, sans-serif; }
+   #contact p.lead { font: 17px/33px 'opensans-light', sans-serif; }
 
 
 }
@@ -189,7 +178,6 @@
       padding-bottom: 12px;
       padding-top: 6px;
    }
-   header .banner-text h1 { font: 68px/1.1em 'opensans-bold', sans-serif; }
    header .banner-text .banner-text-lead {
       font: 16px/1.9em 'opensans-regular', sans-serif;
       width: 85%;
@@ -243,17 +231,12 @@
    /* contact Section
    ----------------------------------------------------------------------- */
    #contact { padding-bottom: 66px; }
-   #contact .section-head { margin-bottom: 12px; }
-   #contact .section-head h2 {
-      font: 16px/24px 'opensans-bold', sans-serif;            
-      text-align: center;   
-      margin-bottom: 30px;
-      text-shadow: 0px 1px 3px rgba(0, 0, 0, 1);
-   }  
-   #contact h2 span { display: block; }
-   #contact .header-col { padding-top: 0; }
-   #contact .header-col h2:before { content: none;	}
-   #contact .section-head p.lead { text-align: center;}
+   #contact h2 {
+      font: 18px/26px 'opensans-bold', sans-serif;
+      letter-spacing: 2px;
+   }
+   #contact h2:before { font-size: 18px; }
+   #contact p.lead { font: 16px/30px 'opensans-light', sans-serif; }
 
    /* footer
    ------------------------------------------------------------------------ */
@@ -291,11 +274,10 @@
    -------------------------------------------------------------------- */
    header .banner { padding-top: 24px; }
    header .banner-text h1 {
-      font: 40px/1.1em 'opensans-bold', sans-serif;      
       margin: 0 auto 24px auto;
    }
    header .banner-text .banner-text-lead {
-      font: 14px/1.9em sans-serif;
+      font: 14px/1.9em 'opensans-regular', sans-serif;
       width: 90%;
    }
   
