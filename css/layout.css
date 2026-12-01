@@ -322,6 +322,7 @@ ul#nav li.current a { color: #FF8A3D; }
 #resume .role-list li {
    color: #5F6A6A;
 }
+#resume .role-intro { margin-bottom: 12px; }
 #resume .role-list {
    margin: 0 0 24px 20px;
    padding: 0;
