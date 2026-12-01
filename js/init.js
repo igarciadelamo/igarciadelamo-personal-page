@@ -7,15 +7,6 @@
  jQuery(document).ready(function($) {
 
 /*----------------------------------------------------*/
-/* FitText Settings
------------------------------------------------------- */
-
-    setTimeout(function() {
-	   $('h1.responsive-headline').fitText(1, { minFontSize: '40px', maxFontSize: '90px' });
-	 }, 100);
-
-
-/*----------------------------------------------------*/
 /* Smooth Scrolling
 ------------------------------------------------------ */
 
@@ -76,41 +67,23 @@
 
 
 /*----------------------------------------------------*/
-/*	Make sure that #header-background-image height is
-/* equal to the browser height.
------------------------------------------------------- */
-
-   $('header').css({ 'height': $(window).height() });
-   $(window).on('resize', function() {
-
-        $('header').css({ 'height': $(window).height() });
-        $('body').css({ 'width': $(window).width() })
-   });
-
-
+/*	Keep the navigation readable over the hero
 /*----------------------------------------------------*/
-/*	Fade In/Out Primary Navigation
-------------------------------------------------------*/
 
-   $(window).on('scroll', function() {
+   var navWrapElement = document.getElementById("nav-wrap");
 
-		var h = $('header').height();
-		var y = $(window).scrollTop();
-      var nav = $('#nav-wrap');
-
-	   if ( (y > h*.20) && (y < h) && ($(window).outerWidth() > 768 ) ) {
-	      nav.fadeOut('fast');
-	   }
-      else {
-         if (y < h*.20) {
-            nav.removeClass('opaque').fadeIn('fast');
-         }
-         else {
-            nav.addClass('opaque').fadeIn('fast');
-         }
+   function updateNavBackground() {
+      if (!navWrapElement) {
+         return;
       }
 
-	});
+      var threshold = window.innerHeight * 0.2;
+      navWrapElement.classList.toggle("opaque", window.scrollY > threshold);
+   }
+
+   window.addEventListener("scroll", updateNavBackground, { passive: true });
+   window.addEventListener("resize", updateNavBackground);
+   updateNavBackground();
 
 
 /*----------------------------------------------------*/

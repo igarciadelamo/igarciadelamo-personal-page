@@ -43,30 +43,38 @@ body { background: #0f0f0f; }
 
 header {
    position: relative;
-   height: 800px;
-   min-height: 500px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   min-height: 100vh;
+   min-height: 100svh;
    width: 100%;
    background: #161415 url(../images/header-background.jpg) no-repeat top center;
    background-image: image-set(
       url("../images/header-background.webp") type("image/webp"),
       url("../images/header-background.jpg") type("image/jpeg")
    );
-   background-size: cover !important;
-	-webkit-background-size: cover !important;
+   background-size: cover;
    text-align: center;
    overflow: hidden;
 }
 
-/* vertically center banner section */
-header:before {
+/* darken the photo so the copy keeps its contrast */
+header::after {
    content: '';
-   display: inline-block;
-   vertical-align: middle;
-   height: 100%;
+   position: absolute;
+   inset: 0;
+   background: linear-gradient(
+      180deg,
+      rgba(10, 10, 10, 0.55),
+      rgba(10, 10, 10, 0.75)
+   );
+   pointer-events: none;
 }
+
 header .banner {
-   display: inline-block;
-   vertical-align: middle;
+   position: relative;
+   z-index: 1;
    margin: 0 auto;
    width: 85%;
    text-align: center;
@@ -74,15 +82,17 @@ header .banner {
 
 header .banner-text { width: 100%; }
 header .banner-text h1 {
-   font: 90px/1.1em 'opensans-bold', sans-serif;
+   font-family: 'opensans-bold', sans-serif;
+   font-size: clamp(4rem, 8vw, 9rem);
+   line-height: 1.1;
    color: #fff;
-   letter-spacing: -2px;
+   letter-spacing: -0.02em;
    margin: 0 auto 18px auto;
    text-shadow: 0px 1px 3px rgba(0, 0, 0, .8);
 }
 header .banner-text .banner-text-lead {
    font: 18px/1.9em 'opensans-regular', sans-serif;
-   color: #F06000;
+   color: #FFB27A;
    margin: 0 auto;
    width: 70%;
    text-shadow: 0px 1px 2px rgba(0, 0, 0, .5);
@@ -127,6 +137,7 @@ header .scrolldown a {
    line-height: 42px;
    color: #fff;
    border-radius: 100%;
+   z-index: 1;
 
    -webkit-transition: all .3s ease-in-out;
    -moz-transition: all .3s ease-in-out;
@@ -155,8 +166,15 @@ header .scrolldown a:hover { color: #11ABB0; }
    position: fixed;
    left: 0;
    top: 0;
+
+   -webkit-transition: background-color 0.2s ease-in-out;
+   transition: background-color 0.2s ease-in-out;
 }
-.opaque { background-color: #333; }
+.opaque {
+   background-color: rgba(15, 15, 15, 0.92);
+   -webkit-backdrop-filter: blur(8px);
+   backdrop-filter: blur(8px);
+}
 
 /* hide toggle button */
 #nav-wrap > a.mobile-btn { display: none; }
@@ -552,39 +570,51 @@ ul#nav li.current a { color: #FF8A3D; }
 
 #contact {
    background: #191919;
-   padding-top: 96px;
-   padding-bottom: 102px;
+   padding-top: 72px;
+   padding-bottom: 84px;
    color: #A3A3A3;
+   text-align: center;
 }
-#contact .section-head { margin-bottom: 42px; }
 
 #contact a, #contact a:visited  { color: #66D0D3; }
 #contact a:hover, #contact a:focus { color: #fff; }
 
 #contact h2 {
-   font: 18px/24px 'opensans-bold', sans-serif;
+   font: 24px/32px 'opensans-bold', sans-serif;
    text-transform: uppercase;
    letter-spacing: 3px;
    color: #EBEEEE;
-   margin-bottom: 6px;
+   margin-bottom: 12px;
 }
-#contact h2 span { display: none; }
 #contact h2:before {
    font-family: 'FontAwesome';
    content: "\f0e0";
-	padding-right: 10px;
-	font-size: 72px;
-   line-height: 72px;
-   text-align: left;
-   float: left;
-   color: #ebeeee;
+   padding-right: 12px;
+   font-size: 24px;
+   color: #66D0D3;
 }
 
 #contact p.lead {
-   font: 18px/36px 'opensans-light', sans-serif;
-   padding-right: 3%;
+   font: 18px/34px 'opensans-light', sans-serif;
+   max-width: 58ch;
+   margin: 0 auto 30px auto;
 }
-#contact .header-col { padding-top: 6px; }
+
+#contact .contact-actions { margin: 0; }
+#contact a.button,
+#contact a.button:visited {
+   background: #66D0D3;
+   color: #102A2B;
+   font: 16px/20px 'opensans-bold', sans-serif;
+   letter-spacing: 0.5px;
+   padding: 14px 24px;
+   margin: 0;
+}
+#contact a.button:hover,
+#contact a.button:focus {
+   background: #9FE3E5;
+   color: #102A2B;
+}
 
 
 /* ------------------------------------------------------------------ */
