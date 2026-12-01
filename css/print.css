@@ -66,7 +66,7 @@ footer,
 
 /* The contact lead is light on screen; it prints too thin */
 #contact p.lead {
-   font-family: 'opensans-regular', sans-serif !important;
+   font-family: var(--font-regular) !important;
 }
 
 /* Tighter copy so the CV fits the page */
@@ -138,7 +138,7 @@ h1, h2, h3, h4 { color: #000 !important; }
    text-transform: uppercase !important;
    margin: 0 0 6pt !important;
    padding-bottom: 3pt !important;
-   border-bottom: 1.5pt solid #11ABB0 !important;
+   border-bottom: 1.5pt solid var(--color-accent-strong) !important;
 }
 
 #resume h2 span {
@@ -200,8 +200,4 @@ h2, h3 {
 /* Icons are hidden, so drop their decorative glyphs and show the heading */
 #contact h2:before {
    content: none !important;
-}
-
-#contact h2 span {
-   display: inline !important;
 }
