@@ -571,13 +571,13 @@ ul#nav li.current a { color: #FF8A3D; }
 #contact {
    background: #191919;
    padding-top: 72px;
-   padding-bottom: 84px;
+   padding-bottom: 72px;
    color: #A3A3A3;
    text-align: center;
 }
 
-#contact a, #contact a:visited  { color: #66D0D3; }
-#contact a:hover, #contact a:focus { color: #fff; }
+#contact a, #contact a:visited  { color: #FF8A3D; }
+#contact a:hover, #contact a:focus { color: #FFB27A; }
 
 #contact h2 {
    font: 24px/32px 'opensans-bold', sans-serif;
@@ -591,29 +591,13 @@ ul#nav li.current a { color: #FF8A3D; }
    content: "\f0e0";
    padding-right: 12px;
    font-size: 24px;
-   color: #66D0D3;
+   color: #FF8A3D;
 }
 
 #contact p.lead {
    font: 18px/34px 'opensans-light', sans-serif;
    max-width: 58ch;
-   margin: 0 auto 30px auto;
-}
-
-#contact .contact-actions { margin: 0; }
-#contact a.button,
-#contact a.button:visited {
-   background: #66D0D3;
-   color: #102A2B;
-   font: 16px/20px 'opensans-bold', sans-serif;
-   letter-spacing: 0.5px;
-   padding: 14px 24px;
-   margin: 0;
-}
-#contact a.button:hover,
-#contact a.button:focus {
-   background: #9FE3E5;
-   color: #102A2B;
+   margin: 0 auto;
 }
 
 
