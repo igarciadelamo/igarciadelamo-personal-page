@@ -215,10 +215,7 @@
    #resume h2 { letter-spacing: 3px; }
    #resume .main-col { padding-right: 30px; }
    #resume h3, #resume .info { text-align: center; }
-   #resume .item-head {
-      justify-content: center;
-      text-align: center;
-   }
+   #resume .item-head { text-align: center; }
    #resume .item-head .info { text-align: center; }
        
 
