@@ -78,7 +78,7 @@
       }
 
       var threshold = window.innerHeight * 0.2;
-      navWrapElement.classList.toggle("opaque", window.scrollY > threshold);
+      navWrapElement.classList.toggle("nav-opaque", window.scrollY > threshold);
    }
 
    window.addEventListener("scroll", updateNavBackground, { passive: true });

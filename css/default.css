@@ -6,22 +6,55 @@
 =====================================================================
 
 TOC:
-a. Reset
-b. Default and Basic Styles
+a. Design tokens
+b. Reset
+c. Default and Basic Styles
    1. Basic
    2. Typography
    3. Links
    4. List
    5. Images
    6. Buttons
-c. Grid
-d. Others
-   1. Clearing
+d. Grid
 
 =====================================================================  */
 
 /* ------------------------------------------------------------------
-/* a. Reset
+/* Design tokens
+/* ------------------------------------------------------------------ */
+
+:root {
+   /* Colour */
+   --color-ink: #313131;
+   --color-body: #5F6A6A;
+   --color-muted: #67717A;
+   --color-surface-soft: #F2F3F3;
+   --color-surface-alt: #EBEEEE;
+   --color-about: #2B2B2B;
+   --color-about-text: #A8A8A8;
+   --color-dark: #191919;
+   --color-darker: #0F0F0F;
+   --color-border: #E8E8E8;
+   --color-border-card: #E1E4E4;
+   --color-border-card-hover: #CDD2D2;
+   --color-accent: #0B7F83;
+   --color-accent-strong: #11ABB0;
+   --color-accent-light: #66D0D3;
+   --color-highlight: #FF8A3D;
+   --color-highlight-soft: #FFB27A;
+   --color-on-dark: #A3A3A3;
+   --color-footer: #8F8F8F;
+   --color-footer-link: #C2C2C2;
+
+   /* Type */
+   --font-light: 'opensans-light', sans-serif;
+   --font-regular: 'opensans-regular', sans-serif;
+   --font-semibold: 'opensans-semibold', sans-serif;
+   --font-bold: 'opensans-bold', sans-serif;
+}
+
+/* ------------------------------------------------------------------
+/* b. Reset
       Adapted from:
       Normalize.css - https://github.com/necolas/normalize.css/
       HTML5 Doctor Reset - html5doctor.com/html-5-reset-stylesheet/
@@ -59,7 +92,7 @@ del { text-decoration: line-through; }
 
 
 /* ------------------------------------------------------------------ */
-/* b. Default and Basic Styles
+/* c. Default and Basic Styles
       Adapted from:
       Skeleton CSS Framework - http://www.getskeleton.com/
       Typeplate Typographic Starter Kit - http://typeplate.com/
@@ -70,8 +103,6 @@ del { text-decoration: line-through; }
 *,
 *:before,
 *:after {
-   -moz-box-sizing: border-box;
-   -webkit-box-sizing: border-box;
    box-sizing: border-box;
 }
 
@@ -82,13 +113,12 @@ html {
 
 body {
    background: #fff;
-   font-family: 'opensans-regular', sans-serif;
+   font-family: var(--font-regular);
    font-weight: normal;
    font-size: 15px;
    line-height: 30px;
-	color: #5F6A6A;
+	color: var(--color-body);
 
-   -webkit-font-smoothing: antialiased; /* Fix for webkit rendering */
 	-webkit-text-size-adjust: 100%;
 }
 
@@ -97,8 +127,8 @@ body {
 --------------------------------------------------------------------- */
 
 h1, h2, h3, h4, h5, h6 {
-   color: #313131;
-	font-family: 'opensans-bold', sans-serif;
+   color: var(--color-ink);
+	font-family: var(--font-bold);
    font-weight: normal;
 }
 h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { font-weight: inherit; }
@@ -109,14 +139,14 @@ h3 { font-size: 22px; line-height: 30px; margin-bottom: 12px; }
 p { margin: 0 0 30px 0; }
 p img { margin: 0; }
 p.lead {
-   font: 19px/36px 'opensans-light', sans-serif;
+   font: 19px/36px var(--font-light);
    margin-bottom: 18px;
 }
 
 /* for 'em' and 'strong' tags, font-size and line-height should be same with
 the body tag due to rendering problems in some browsers */
 
-hr { border: solid #E3E3E3; border-width: 1px 0 0; clear: both; margin: 11px 0 30px; height: 0; }
+hr { border: solid var(--color-border); border-width: 1px 0 0; clear: both; margin: 11px 0 30px; height: 0; }
 
 
 /*  3. Links  ------------------------------------------------------- */
@@ -124,14 +154,11 @@ hr { border: solid #E3E3E3; border-width: 1px 0 0; clear: both; margin: 11px 0 3
 a, a:visited {
    text-decoration: none;
    outline: 0;
-   color: #0B7F83;
+   color: var(--color-accent);
 
-   -webkit-transition: color .3s ease-in-out;
-   -moz-transition: color .3s ease-in-out;
-   -o-transition: color .3s ease-in-out;
    transition: color .3s ease-in-out;
 }
-a:hover, a:focus { color: #313131; }
+a:hover, a:focus { color: var(--color-ink); }
 p a, p a:visited { line-height: inherit; }
 
 
@@ -150,11 +177,9 @@ img {
 
 /*  6. Buttons  --------------------------------------------------------- */
 
-.button,
-.button:visited,
 button {
-   font: 16px/30px 'opensans-bold', sans-serif;
-   background: #11ABB0;
+   font: 16px/30px var(--font-bold);
+   background: var(--color-accent-strong);
    display: inline-block;
 	text-decoration: none;
    letter-spacing: 0;
@@ -165,25 +190,16 @@ button {
    cursor: pointer;
    height: auto;
 
-   -webkit-transition: all .2s ease-in-out;
-	-moz-transition: all .2s ease-in-out;
-	-o-transition: all .2s ease-in-out;
-	-ms-transition: all .2s ease-in-out;
 	transition: all .2s ease-in-out;
 
-   -moz-border-radius: 3px;
-   -webkit-border-radius: 3px;
-   -khtml-border-radius: 3px;
    border-radius: 3px;
 }
 
-.button:hover,
 button:hover {
    background: #3d4145;
    color: #fff;
 }
 
-.button:active,
 button:active {
    background: #3d4145;
    color: #fff;
@@ -197,7 +213,7 @@ button::-moz-focus-inner {
 
 
 /* ------------------------------------------------------------------ */
-/* c. Grid
+/* d. Grid
 ---------------------------------------------------------------------
    gutter = 40px.
 /* ------------------------------------------------------------------ */
@@ -235,7 +251,6 @@ button::-moz-focus-inner {
 .column.collapsed, .columns.collapsed  { padding: 0; }
 
 [class*="column"] + [class*="column"]:last-child { float: right; }
-[class*="column"] + [class*="column"].end { float: right; }
 
 /* column widths */
 .row .two         { width: 16.66667%; }
@@ -243,20 +258,6 @@ button::-moz-focus-inner {
 .row .nine        { width: 75%; }
 .row .ten         { width: 83.33333%; }
 .row .twelve      { width: 100%; }
-
-/* block grids
---------------------------------------------------------------------- */
-.bgrid-quarters [class*="column"] { width: 25%; }
-
-[class*="bgrid"] [class*="column"] + [class*="column"]:last-child { float: left; }
-
-/* block grids on small screens
---------------------------------------------------------------- */
-@media only screen and (max-width: 900px) {
-
-   .s-bgrid-thirds [class*="column"] { width: 33.33333%; }
-
-}
 
 /* mobile wide/smaller tablets
 --------------------------------------------------------------- */
@@ -277,7 +278,6 @@ button::-moz-focus-inner {
    .row .row { width: auto; max-width: none; margin: 0 -30px; }
 
    [class*="column"] + [class*="column"]:last-child { float: none; }
-   [class*="bgrid"] [class*="column"] + [class*="column"]:last-child { float: none; }
 }
 
 /* mobile narrow
@@ -286,22 +286,5 @@ button::-moz-focus-inner {
 
    .row { width: auto; }
 
-}
-
-/* ------------------------------------------------------------------ */
-/* d. Others
-/* ------------------------------------------------------------------ */
-
-/*  1. Clearing
-    (http://nicolasgallagher.com/micro-clearfix-hack/
---------------------------------------------------------------------- */
-
-.cf:before,
-.cf:after {
-    content: " ";
-    display: table;
-}
-.cf:after {
-    clear: both;
 }
 

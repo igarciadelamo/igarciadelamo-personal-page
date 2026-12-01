@@ -27,7 +27,7 @@
    ------------------------------------------------------------------ */
    header .banner { padding-bottom: 12px; }
    header .banner-text .banner-text-lead {
-      font: 17px/1.9em 'opensans-regular', sans-serif;
+      font: 17px/1.9em var(--font-regular);
       width: 80%;
    }
    header .banner-text hr {
@@ -36,7 +36,7 @@
    }
    /* nav-wrap */
    #nav-wrap {
-      font: 11px 'opensans-bold', sans-serif;
+      font: 11px var(--font-bold);
       letter-spacing: 1.5px;
    }
 
@@ -51,7 +51,7 @@
 
    /* Resume Section
    ------------------------------------------------------------------- */
-   #resume h2 { font: 16px/24px 'opensans-bold', sans-serif; }
+   #resume h2 { font: 16px/24px var(--font-bold); }
    #resume .main-col { padding-right: 5%; }   
 
 
@@ -62,7 +62,7 @@
 
    /* Contact Section
    ------------------------------------------------------------------- */
-   #contact p.lead { font: 17px/33px 'opensans-light', sans-serif; }
+   #contact p.lead { font: 17px/33px var(--font-light); }
 
 
 }
@@ -84,7 +84,7 @@
    /* mobile navigation
    -------------------------------------------------------------------- */
    #nav-wrap {
-      font: 12px 'opensans-bold', sans-serif;
+      font: 12px var(--font-bold);
       background: transparent !important;
       letter-spacing: 1.5px;  
       width: auto;
@@ -179,7 +179,7 @@
       padding-top: 6px;
    }
    header .banner-text .banner-text-lead {
-      font: 16px/1.9em 'opensans-regular', sans-serif;
+      font: 16px/1.9em var(--font-regular);
       width: 85%;
    }
    header .banner-text hr {
@@ -229,11 +229,11 @@
    ----------------------------------------------------------------------- */
    #contact { padding-bottom: 66px; }
    #contact h2 {
-      font: 18px/26px 'opensans-bold', sans-serif;
+      font: 18px/26px var(--font-bold);
       letter-spacing: 2px;
    }
    #contact h2:before { font-size: 18px; }
-   #contact p.lead { font: 16px/30px 'opensans-light', sans-serif; }
+   #contact p.lead { font: 16px/30px var(--font-light); }
 
    /* footer
    ------------------------------------------------------------------------ */
@@ -274,7 +274,7 @@
       margin: 0 auto 24px auto;
    }
    header .banner-text .banner-text-lead {
-      font: 14px/1.9em 'opensans-regular', sans-serif;
+      font: 14px/1.9em var(--font-regular);
       width: 90%;
    }
   
