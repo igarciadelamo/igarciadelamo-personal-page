@@ -30,7 +30,7 @@ body { background: var(--color-darker); }
    padding: 12px 18px;
    background: #fff;
    color: #111;
-   font: 14px/1.4 var(--font-bold);
+   font: var(--weight-bold) 14px/1.4 var(--font-body);
 }
 .skip-link:focus {
    left: 20px;
@@ -82,7 +82,8 @@ header .banner {
 
 header .banner-text { width: 100%; }
 header .banner-text h1 {
-   font-family: var(--font-bold);
+   font-family: var(--font-body);
+   font-weight: var(--weight-bold);
    font-size: clamp(4rem, 8vw, 9rem);
    line-height: 1.1;
    color: #fff;
@@ -91,7 +92,7 @@ header .banner-text h1 {
    text-shadow: 0px 1px 3px rgba(0, 0, 0, .8);
 }
 header .banner-text .banner-text-lead {
-   font: 18px/1.9em var(--font-regular);
+   font: var(--weight-regular) 18px/1.9em var(--font-body);
    color: var(--color-highlight-soft);
    margin: 0 auto;
    width: 70%;
@@ -154,7 +155,7 @@ header .scrolldown a:hover { color: var(--color-accent-strong); }
 
 /* nav-wrap */
 #nav-wrap {
-   font: 12px var(--font-bold);
+   font: var(--weight-bold) 12px var(--font-body);
    width: 100%;
    text-transform: uppercase;
    letter-spacing: 2.5px;
@@ -224,7 +225,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 #about a:hover, #about a:focus { color: var(--color-accent-strong); }
 
 #about h2 {
-   font: 22px/30px var(--font-bold);
+   font: var(--weight-bold) 22px/30px var(--font-body);
    color: #fff;
    margin-bottom: 12px;
 }
@@ -256,7 +257,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 #resume a:hover, #resume a:focus { color: var(--color-ink); }
 
 #resume h2 {
-   font: 18px/24px var(--font-bold);
+   font: var(--weight-bold) 18px/24px var(--font-body);
    text-transform: uppercase;
    letter-spacing: 1px;
    margin-bottom: 12px;
@@ -266,7 +267,7 @@ ul#nav li.current a { color: var(--color-highlight); }
    padding-bottom: 6px;
 }
 #resume h3 {
-   font: 25px/30px var(--font-bold);
+   font: var(--weight-bold) 25px/30px var(--font-body);
 }
 
 #resume .header-col { padding-top: 9px; }
@@ -297,7 +298,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 #resume .main-col p,
 #resume .main-col .role-list { max-width: 68ch; }
 #resume .info {
-   font: 16px/24px var(--font-regular);
+   font: var(--weight-regular) 16px/24px var(--font-body);
    color: var(--color-muted);
    margin-bottom: 18px;
    margin-top: 9px;
@@ -307,7 +308,7 @@ ul#nav li.current a { color: var(--color-highlight); }
    margin-left: 5px;
 }
 #resume .date {
-   font: 15px/24px var(--font-regular);
+   font: var(--weight-regular) 15px/24px var(--font-body);
    margin-top: 6px;
 }
 #resume p,
@@ -336,7 +337,7 @@ ul#nav li.current a { color: var(--color-highlight); }
    padding-bottom: 60px;
 }
 #portfolio h2 {
-   font: 15px/24px var(--font-semibold);
+   font: var(--weight-semibold) 15px/24px var(--font-body);
    text-transform: uppercase;
    letter-spacing: 1px;
    text-align: center;
@@ -437,14 +438,14 @@ ul#nav li.current a { color: var(--color-highlight); }
 }
 .portfolio-item .portfolio-item-meta { padding: 14px 16px 16px; }
 .portfolio-item .portfolio-item-meta h3 {
-   font: 15px/21px var(--font-bold);
+   font: var(--weight-bold) 15px/21px var(--font-body);
    color: var(--color-ink);
    margin-bottom: 2px;
 
    transition: color 0.2s ease-in-out;
 }
 .portfolio-item .portfolio-item-meta p {
-   font: 11px/18px var(--font-regular);
+   font: var(--weight-regular) 11px/18px var(--font-body);
    color: var(--color-body);
    text-transform: uppercase;
    letter-spacing: 1.5px;
@@ -473,17 +474,17 @@ ul#nav li.current a { color: var(--color-highlight); }
 .popup-modal picture { display: block; }
 .popup-modal .description-box { padding: 12px 36px 18px 36px; }
 .popup-modal .description-box h3 {
-   font: 15px/24px var(--font-bold);
+   font: var(--weight-bold) 15px/24px var(--font-body);
 	margin-bottom: 12px;
    color: #111;
 }
 .popup-modal .description-box p {
-	font: 14px/24px var(--font-regular);
+	font: var(--weight-regular) 14px/24px var(--font-body);
    color: #6B6B6B;
    margin-bottom: 12px;
 }
 .popup-modal .description-box .categories {
-   font: 11px/21px var(--font-light);
+   font: var(--weight-light) 11px/21px var(--font-body);
    color: #6B6B6B;
    text-transform: uppercase;
    letter-spacing: 2px;
@@ -501,7 +502,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 .popup-modal .link-box a,
 .popup-modal .link-box button {
    color: #fff;
-	font: 11px/21px var(--font-bold);
+	font: var(--weight-bold) 11px/21px var(--font-body);
 	text-transform: uppercase;
    letter-spacing: 3px;
    cursor: pointer;
@@ -550,7 +551,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 #contact a:hover, #contact a:focus { color: var(--color-highlight-soft); }
 
 #contact h2 {
-   font: 24px/32px var(--font-bold);
+   font: var(--weight-bold) 24px/32px var(--font-body);
    text-transform: uppercase;
    letter-spacing: 3px;
    color: var(--color-surface-alt);
@@ -565,7 +566,7 @@ ul#nav li.current a { color: var(--color-highlight); }
 }
 
 #contact p.lead {
-   font: 18px/34px var(--font-light);
+   font: var(--weight-light) 18px/34px var(--font-body);
    max-width: 58ch;
    margin: 0 auto;
 }

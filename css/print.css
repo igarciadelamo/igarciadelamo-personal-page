@@ -66,7 +66,8 @@ footer,
 
 /* The contact lead is light on screen; it prints too thin */
 #contact p.lead {
-   font-family: var(--font-regular) !important;
+   font-family: var(--font-body) !important;
+   font-weight: var(--weight-regular) !important;
 }
 
 /* Tighter copy so the CV fits the page */
