@@ -359,10 +359,31 @@
             <!-- portfolio-wrapper -->
             <div id="portfolio-wrapper" class="bgrid-quarters s-bgrid-thirds cf">
 
-          	   <div class="columns portfolio-item">
+               <div class="columns portfolio-item">
                   <div class="item-wrap">
 
                      <a href="#modal-01">
+                        <picture>
+                           <source type="image/avif" srcset="images/portfolio/txoka.avif">
+                           <source type="image/webp" srcset="images/portfolio/txoka.webp">
+                           <img alt="" src="images/portfolio/txoka.png" width="500" height="500" loading="lazy" decoding="async">
+                        </picture>
+                        <div class="overlay">
+                           <div class="portfolio-item-meta">
+                              <h3>Txoka</h3>
+                              <p>Android, Kotlin</p>
+          					   </div>
+                        </div>
+                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
+                     </a>
+
+                  </div>
+          		</div> <!-- item end -->
+
+               <div class="columns portfolio-item">
+                  <div class="item-wrap">
+
+                     <a href="#modal-02">
                         <picture>
                            <source type="image/avif" srcset="images/portfolio/misdatos.avif">
                            <source type="image/webp" srcset="images/portfolio/misdatos.webp">
@@ -383,7 +404,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-02">
+                     <a href="#modal-03">
                         <picture>
                            <source type="image/avif" srcset="images/portfolio/bird.avif">
                            <source type="image/webp" srcset="images/portfolio/bird.webp">
@@ -404,7 +425,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-03">
+                     <a href="#modal-04">
                         <picture>
                            <source type="image/avif" srcset="images/portfolio/cupido.avif">
                            <source type="image/webp" srcset="images/portfolio/cupido.webp">
@@ -414,27 +435,6 @@
                            <div class="portfolio-item-meta">
                               <h3>TelegramBot for Valentine's Day</h3>
                               <p>Python</p>
-          					   </div>
-                        </div>
-                        <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
-                     </a>
-
-                  </div>
-          		</div> <!-- item end -->
-
-               <div class="columns portfolio-item">
-                  <div class="item-wrap">
-
-                     <a href="#modal-04">
-                        <picture>
-                           <source type="image/avif" srcset="images/portfolio/girl.avif">
-                           <source type="image/webp" srcset="images/portfolio/girl.webp">
-                           <img alt="" src="images/portfolio/girl.jpg" width="500" height="500" loading="lazy" decoding="async">
-                        </picture>
-                        <div class="overlay">
-                           <div class="portfolio-item-meta">
-                              <h3>Patient File</h3>
-                              <p>React, Typescript</p>
           					   </div>
                         </div>
                         <div class="link-icon"><i class="fa fa-plus" aria-hidden="true"></i></div>
@@ -454,6 +454,28 @@
          <div id="modal-01" class="popup-modal mfp-hide">
 
 		      <picture>
+		         <source type="image/avif" srcset="images/portfolio/modal-txoka.avif">
+		         <source type="image/webp" srcset="images/portfolio/modal-txoka.webp">
+		         <img class="scale-with-grid" src="images/portfolio/modal-txoka.jpg" alt="Txoka app feature graphic" width="1024" height="500" loading="lazy" decoding="async" />
+		      </picture>
+
+		      <div class="description-box">
+			      <h3>Txoka</h3>
+			      <p>In production on Google Play. Android app that shares your contact card phone to phone over NFC. No account, no ads and no internet permission: everything stays on your phone.</p>
+               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Android, Kotlin, NFC</span>
+		      </div>
+
+            <div class="link-box">
+               <a href="https://play.google.com/store/apps/details?id=es.igarciadelamo.txoka" target="_blank" rel="noopener noreferrer">Google Play</a>
+               <a href="https://github.com/igarciadelamo/txoka" target="_blank" rel="noopener noreferrer">Source code</a>
+		         <button type="button" class="popup-modal-dismiss">Close</button>
+            </div>
+
+	      </div><!-- modal-01 End -->
+
+         <div id="modal-02" class="popup-modal mfp-hide">
+
+		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/modal-misdatos.avif">
 		         <source type="image/webp" srcset="images/portfolio/modal-misdatos.webp">
 		         <img class="scale-with-grid" src="images/portfolio/modal-misdatos.png" alt="My Data app screenshot" width="1024" height="500" loading="lazy" decoding="async" />
@@ -470,9 +492,9 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-01 End -->
+	      </div><!-- modal-02 End -->
 
-         <div id="modal-02" class="popup-modal mfp-hide">
+         <div id="modal-03" class="popup-modal mfp-hide">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/modal-bird.avif">
@@ -491,9 +513,9 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-02 End -->
+	      </div><!-- modal-03 End -->
 
-         <div id="modal-03" class="popup-modal mfp-hide">
+         <div id="modal-04" class="popup-modal mfp-hide">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/model-cupido.avif">
@@ -509,26 +531,6 @@
 
             <div class="link-box">
                <a href="https://github.com/igarciadelamo/escupidobot" target="_blank" rel="noopener noreferrer">Source code</a>
-		         <button type="button" class="popup-modal-dismiss">Close</button>
-            </div>
-
-	      </div><!-- modal-03 End -->
-
-         <div id="modal-04" class="popup-modal mfp-hide">
-
-		      <picture>
-		         <source type="image/avif" srcset="images/portfolio/modal-girl.avif">
-		         <source type="image/webp" srcset="images/portfolio/modal-girl.webp">
-		         <img class="scale-with-grid" src="images/portfolio/modal-girl.jpg" alt="Patient File screenshot" width="1050" height="700" loading="lazy" decoding="async" />
-		      </picture>
-
-		      <div class="description-box">
-			      <h3>Patient File</h3>
-			      <p>Developing phase. Web application to manage information about patients.</p>
-               <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>React, Typescript</span>
-		      </div>
-
-            <div class="link-box">
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
