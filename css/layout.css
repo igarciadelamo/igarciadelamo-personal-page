@@ -463,12 +463,43 @@ ul#nav li.current a { color: var(--color-highlight); }
 
 /* popup modal */
 .popup-modal {
-	max-width: 550px;
-	background: #fff;
-	position: relative;
-	margin: 0 auto;
+   width: calc(100% - 32px);
+   max-width: 550px;
+   max-height: calc(100vh - 48px);
+   margin: auto;
+   padding: 0;
+   border: 0;
+   background: #fff;
+   color: #111;
+   overflow-y: auto;
+   overscroll-behavior: contain;
+   opacity: 0;
+   transform: translateY(12px);
+   transition: opacity 200ms ease, transform 200ms ease,
+      display 200ms allow-discrete, overlay 200ms allow-discrete;
 }
-.popup-modal picture { display: block; }
+.popup-modal[open] {
+   opacity: 1;
+   transform: none;
+}
+@starting-style {
+   .popup-modal[open] { opacity: 0; transform: translateY(12px); }
+}
+.popup-modal::backdrop {
+   background: rgba(0, 0, 0, 0.8);
+   opacity: 0;
+   transition: opacity 200ms ease,
+      display 200ms allow-discrete, overlay 200ms allow-discrete;
+}
+.popup-modal[open]::backdrop { opacity: 1; }
+@starting-style {
+   .popup-modal[open]::backdrop { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+   .popup-modal,
+   .popup-modal::backdrop { transition: none; }
+}
+.popup-modal picture { display: block; }.popup-modal img { display: block; width: 100%; height: auto; }
 .popup-modal .description-box { padding: 12px 36px 18px 36px; }
 .popup-modal .description-box h3 {
    font: var(--weight-bold) 15px/24px var(--font-body);
@@ -513,24 +544,6 @@ ul#nav li.current a { color: var(--color-highlight); }
 .popup-modal button:hover {	color: #00CCCC; }
 .popup-modal .link-box a + a,
 .popup-modal .popup-modal-dismiss { margin-left: 24px; }
-
-
-/* fadein/fadeout effect for modal popup
-/* ------------------------------------------------------------------ */
-
-/* content at start */
-.mfp-fade.mfp-wrap .mfp-content .popup-modal {
-   opacity: 0;
-   transition: all 200ms ease-in-out;
-}
-/* content fadein */
-.mfp-fade.mfp-wrap.mfp-ready .mfp-content .popup-modal {
-   opacity: 1;
-}
-/* content fadeout */
-.mfp-fade.mfp-wrap.mfp-removing .mfp-content .popup-modal {
-   opacity: 0;
-}
 
 /* ------------------------------------------------------------------ */
 /* f. Contact Section

@@ -4,43 +4,70 @@
 /*
 -----------------------------------------------------------------------------------*/
 
- jQuery(document).ready(function($) {
+(function () {
+   'use strict';
+
+   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+   var navWrap = document.getElementById('nav-wrap');
+   var navLinks = document.querySelectorAll('ul#nav a');
+   var sections = document.querySelectorAll('section[id]');
+
+   document.documentElement.classList.add('js');
+
 
 /*----------------------------------------------------*/
-/* Smooth Scrolling
------------------------------------------------------- */
+/* Smooth scrolling
+/*----------------------------------------------------*/
 
-   $('.smoothscroll').on('click',function (e) {
-	    e.preventDefault();
+   function scrollToHash(hash) {
+      var target = hash && hash.length > 1 ? document.querySelector(hash) : null;
 
-	    var target = this.hash,
-	    $target = $(target);
+      if (!target) {
+         return false;
+      }
 
-	    $('html, body').stop().animate({
-	        'scrollTop': $target.offset().top
-	    }, 800, 'swing', function () {
-	        window.location.hash = target;
-	    });
-	});
+      target.scrollIntoView({
+         behavior: reduceMotion.matches ? 'auto' : 'smooth',
+         block: 'start'
+      });
+
+      if (window.history && window.history.pushState) {
+         window.history.pushState(null, '', hash);
+      }
+
+      return true;
+   }
+
+   var smoothLinks = document.querySelectorAll('.smoothscroll');
+
+   for (var i = 0; i < smoothLinks.length; i++) {
+      smoothLinks[i].addEventListener('click', function (event) {
+         if (event.defaultPrevented || event.button !== 0 ||
+             event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+            return;
+         }
+
+         if (scrollToHash(this.getAttribute('href'))) {
+            event.preventDefault();
+         }
+      });
+   }
 
 
 /*----------------------------------------------------*/
 /* Highlight the current section in the navigation bar
-------------------------------------------------------*/
-
-   var navSections = document.querySelectorAll("section[id]");
-   var navLinks = document.querySelectorAll("#nav a");
+/*----------------------------------------------------*/
 
    function setActiveSection(id) {
       for (var i = 0; i < navLinks.length; i++) {
          var link = navLinks[i];
          var item = link.parentNode;
 
-         if (link.getAttribute("href") === "#" + id) {
-            item.classList.add("current");
+         if (link.getAttribute('href') === '#' + id) {
+            item.classList.add('current');
          }
          else {
-            item.classList.remove("current");
+            item.classList.remove('current');
          }
       }
    }
@@ -49,8 +76,8 @@
       var marker = window.pageYOffset + window.innerHeight * 0.35;
       var active = null;
 
-      for (var i = 0; i < navSections.length; i++) {
-         var section = navSections[i];
+      for (var i = 0; i < sections.length; i++) {
+         var section = sections[i];
          var top = section.getBoundingClientRect().top + window.pageYOffset;
 
          if (top <= marker) {
@@ -58,67 +85,98 @@
          }
       }
 
-      setActiveSection(active ? active.id : "home");
+      setActiveSection(active ? active.id : 'home');
    }
 
-   window.addEventListener("scroll", updateActiveSection, { passive: true });
-   window.addEventListener("resize", updateActiveSection);
+   window.addEventListener('scroll', updateActiveSection, { passive: true });
+   window.addEventListener('resize', updateActiveSection);
    updateActiveSection();
 
 
 /*----------------------------------------------------*/
-/*	Keep the navigation readable over the hero
+/* Keep the navigation readable over the hero
 /*----------------------------------------------------*/
 
-   var navWrapElement = document.getElementById("nav-wrap");
-
    function updateNavBackground() {
-      if (!navWrapElement) {
+      if (!navWrap) {
          return;
       }
 
       var threshold = window.innerHeight * 0.2;
-      navWrapElement.classList.toggle("nav-opaque", window.scrollY > threshold);
+      navWrap.classList.toggle('nav-opaque', window.scrollY > threshold);
    }
 
-   window.addEventListener("scroll", updateNavBackground, { passive: true });
-   window.addEventListener("resize", updateNavBackground);
+   window.addEventListener('scroll', updateNavBackground, { passive: true });
+   window.addEventListener('resize', updateNavBackground);
    updateNavBackground();
 
 
 /*----------------------------------------------------*/
-/*	Modal Popup
-------------------------------------------------------*/
+/* Project dialogs
+/*----------------------------------------------------*/
 
-    $('.item-wrap a').magnificPopup({
+   var dialogs = document.querySelectorAll('dialog.popup-modal');
 
-       type:'inline',
-       fixedContentPos: false,
-       removalDelay: 200,
-       showCloseBtn: false,
-       mainClass: 'mfp-fade'
+   for (var d = 0; d < dialogs.length; d++) {
+      // A click on the backdrop targets the dialog itself
+      dialogs[d].addEventListener('click', function (event) {
+         if (event.target === this) {
+            this.close();
+         }
+      });
+   }
 
-    });
+   var projectLinks = document.querySelectorAll('.item-wrap a');
 
-    $(document).on('click', '.popup-modal-dismiss', function (e) {
-    		e.preventDefault();
-    		$.magnificPopup.close();
-    });
+   for (var p = 0; p < projectLinks.length; p++) {
+      projectLinks[p].addEventListener('click', function (event) {
+         var dialog = document.querySelector(this.getAttribute('href'));
+
+         if (!dialog || typeof dialog.showModal !== 'function') {
+            return;
+         }
+
+         event.preventDefault();
+
+         if (!dialog.open) {
+            dialog.showModal();
+         }
+      });
+   }
+
+   var dismissButtons = document.querySelectorAll('.popup-modal-dismiss');
+
+   for (var b = 0; b < dismissButtons.length; b++) {
+      dismissButtons[b].addEventListener('click', function () {
+         var dialog = this.closest('dialog');
+
+         if (dialog) {
+            dialog.close();
+         }
+      });
+   }
 
 
 /*----------------------------------------------------*/
-/*	Mobile navigation
+/* Mobile navigation
 /*----------------------------------------------------*/
 
-   var $navWrap = $('#nav-wrap');
-   var $navOpen = $navWrap.find('.nav-open-btn');
+   var navToggle = navWrap ? navWrap.querySelector('.nav-open-btn') : null;
+   var navClose = navWrap ? navWrap.querySelector('.nav-close-btn') : null;
 
    function setMobileNav(open, focusTarget) {
-      $navWrap.toggleClass('nav-open', open);
-      $navOpen.attr('aria-expanded', open ? 'true' : 'false');
+      if (!navWrap) {
+         return;
+      }
+
+      navWrap.classList.toggle('nav-open', open);
+
+      if (navToggle) {
+         navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
 
       if (!open && window.location.hash === '#nav-wrap') {
-         history.replaceState(null, '', window.location.pathname + window.location.search);
+         window.history.replaceState(null, '', window.location.pathname + window.location.search);
       }
 
       if (!focusTarget) {
@@ -126,24 +184,39 @@
       }
 
       if (open) {
-         $navWrap.find('ul#nav a').first().focus();
+         var firstLink = navWrap.querySelector('ul#nav a');
+
+         if (firstLink) {
+            firstLink.focus();
+         }
       }
-      else {
-         $navOpen.focus();
+      else if (navToggle) {
+         navToggle.focus();
       }
    }
 
-   $navWrap.on('click', '.mobile-btn', function (e) {
-      e.preventDefault();
-      setMobileNav(!$navWrap.hasClass('nav-open'), true);
-   });
+   if (navToggle) {
+      navToggle.addEventListener('click', function (event) {
+         event.preventDefault();
+         setMobileNav(!navWrap.classList.contains('nav-open'), true);
+      });
+   }
 
-   $navWrap.on('click', 'ul#nav a', function () {
-      setMobileNav(false, false);
-   });
+   if (navClose) {
+      navClose.addEventListener('click', function (event) {
+         event.preventDefault();
+         setMobileNav(false, true);
+      });
+   }
 
-   $(document).on('keyup', function (e) {
-      if (e.keyCode === 27 && $navWrap.hasClass('nav-open')) {
+   for (var n = 0; n < navLinks.length; n++) {
+      navLinks[n].addEventListener('click', function () {
+         setMobileNav(false, false);
+      });
+   }
+
+   document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && navWrap && navWrap.classList.contains('nav-open')) {
          setMobileNav(false, true);
       }
    });
@@ -152,14 +225,4 @@
       setMobileNav(true, false);
    }
 
-   document.documentElement.classList.add('js');
-
-});
-
-
-
-
-
-
-
-
+})();
