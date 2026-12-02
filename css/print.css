@@ -3,7 +3,7 @@
 *   Ceevee Print Stylesheet
 
 *   The screen keeps the hero, the menu and the projects. Paper gets
-*   the CV: about, experience and contact.
+*   the CV: about and experience.
 
 ================================================================== */
 
@@ -28,6 +28,7 @@ header,
 .skip-link,
 .scrolldown,
 #go-top,
+#contact,
 #portfolio,
 .mfp-hide,
 footer,
@@ -37,8 +38,7 @@ footer,
 
 /* Sections */
 #about,
-#resume,
-#contact {
+#resume {
    background: #fff !important;
    color: #000 !important;
    padding: 0 !important;
@@ -47,16 +47,12 @@ footer,
 
 #about h2,
 #resume h2,
-#contact h2,
-#contact h4,
-#about p,
-#contact p {
+#about p {
    color: #000 !important;
 }
 
 #about a,
 #resume a,
-#contact a,
 #resume p,
 #resume li,
 #resume .info,
@@ -64,21 +60,20 @@ footer,
    color: #222 !important;
 }
 
-/* The contact lead is light on screen; it prints too thin */
-#contact p.lead {
-   font-family: var(--font-body) !important;
-   font-weight: var(--weight-regular) !important;
-}
-
 /* Tighter copy so the CV fits the page */
 #about p,
-#resume p,
-#contact p,
-#contact p.lead {
+#resume p {
    font-size: 10.5pt !important;
    line-height: 1.45 !important;
    margin-bottom: 6pt !important;
    padding-right: 0 !important;
+}
+
+/* Descriptions use the full column on paper */
+#resume .item-head,
+#resume p,
+#resume .role-list {
+   max-width: none !important;
 }
 
 /* One column on paper */
@@ -89,14 +84,16 @@ footer,
 }
 
 #about .columns,
-#resume .columns,
-#contact .columns {
+#resume .columns {
    float: none !important;
    width: 100% !important;
    padding: 0 !important;
 }
 
 #about .profile-pic { display: none !important; }
+
+/* Separate the CV sections on paper */
+#about { margin-bottom: 14pt !important; }
 
 #resume .header-col {
    margin-bottom: 8pt;
@@ -130,8 +127,7 @@ h1, h2, h3, h4 { color: #000 !important; }
 
 /* Section headings: same size on every section */
 #about h2,
-#resume h2,
-#contact h2 {
+#resume h2 {
    display: inline-block !important;
    font-size: 10.5pt !important;
    line-height: 1.4 !important;
@@ -195,10 +191,5 @@ h2, h3 {
 }
 
 .print-only a::after {
-   content: none !important;
-}
-
-/* Icons are hidden, so drop their decorative glyphs and show the heading */
-#contact h2:before {
    content: none !important;
 }
