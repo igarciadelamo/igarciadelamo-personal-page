@@ -1,30 +1,37 @@
-/* Open Sans, only the weights used by the site. */
+/* Open Sans, one family with the weights used by the site. */
 
 @font-face {
-    font-family: 'opensans-regular';
-    src: url('fonts/opensans/OpenSans-Regular-webfont.woff') format('woff');
-    font-weight: normal;
+    font-family: 'Open Sans';
+    src: url('fonts/opensans/OpenSans-Light-webfont.woff2') format('woff2'),
+         url('fonts/opensans/OpenSans-Light-webfont.woff') format('woff');
+    font-weight: 300;
     font-style: normal;
     font-display: swap;
 }
+
 @font-face {
-    font-family: 'opensans-light';
-    src: url('fonts/opensans/OpenSans-Light-webfont.woff') format('woff');
-    font-weight: normal;
+    font-family: 'Open Sans';
+    src: url('fonts/opensans/OpenSans-Regular-webfont.woff2') format('woff2'),
+         url('fonts/opensans/OpenSans-Regular-webfont.woff') format('woff');
+    font-weight: 400;
     font-style: normal;
     font-display: swap;
 }
+
 @font-face {
-    font-family: 'opensans-semibold';
-    src: url('fonts/opensans/OpenSans-Semibold-webfont.woff') format('woff');
-    font-weight: normal;
+    font-family: 'Open Sans';
+    src: url('fonts/opensans/OpenSans-Semibold-webfont.woff2') format('woff2'),
+         url('fonts/opensans/OpenSans-Semibold-webfont.woff') format('woff');
+    font-weight: 600;
     font-style: normal;
     font-display: swap;
 }
+
 @font-face {
-    font-family: 'opensans-bold';
-    src: url('fonts/opensans/OpenSans-Bold-webfont.woff') format('woff');
-    font-weight: normal;
+    font-family: 'Open Sans';
+    src: url('fonts/opensans/OpenSans-Bold-webfont.woff2') format('woff2'),
+         url('fonts/opensans/OpenSans-Bold-webfont.woff') format('woff');
+    font-weight: 700;
     font-style: normal;
     font-display: swap;
 }

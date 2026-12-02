@@ -27,7 +27,7 @@
    ------------------------------------------------------------------ */
    header .banner { padding-bottom: 12px; }
    header .banner-text .banner-text-lead {
-      font: 17px/1.9em var(--font-regular);
+      font: var(--weight-regular) 17px/1.9em var(--font-body);
       width: 80%;
    }
    header .banner-text hr {
@@ -36,7 +36,7 @@
    }
    /* nav-wrap */
    #nav-wrap {
-      font: 11px var(--font-bold);
+      font: var(--weight-bold) 11px var(--font-body);
       letter-spacing: 1.5px;
    }
 
@@ -51,7 +51,7 @@
 
    /* Resume Section
    ------------------------------------------------------------------- */
-   #resume h2 { font: 16px/24px var(--font-bold); }
+   #resume h2 { font: var(--weight-bold) 16px/24px var(--font-body); }
    #resume .main-col { padding-right: 5%; }   
 
 
@@ -62,7 +62,7 @@
 
    /* Contact Section
    ------------------------------------------------------------------- */
-   #contact p.lead { font: 17px/33px var(--font-light); }
+   #contact p.lead { font: var(--weight-light) 17px/33px var(--font-body); }
 
 
 }
@@ -84,7 +84,7 @@
    /* mobile navigation
    -------------------------------------------------------------------- */
    #nav-wrap {
-      font: 12px var(--font-bold);
+      font: var(--weight-bold) 12px var(--font-body);
       background: transparent !important;
       letter-spacing: 1.5px;  
       width: auto;
@@ -179,7 +179,7 @@
       padding-top: 6px;
    }
    header .banner-text .banner-text-lead {
-      font: 16px/1.9em var(--font-regular);
+      font: var(--weight-regular) 16px/1.9em var(--font-body);
       width: 85%;
    }
    header .banner-text hr {
@@ -229,11 +229,11 @@
    ----------------------------------------------------------------------- */
    #contact { padding-bottom: 66px; }
    #contact h2 {
-      font: 18px/26px var(--font-bold);
+      font: var(--weight-bold) 18px/26px var(--font-body);
       letter-spacing: 2px;
    }
    #contact h2:before { font-size: 18px; }
-   #contact p.lead { font: 16px/30px var(--font-light); }
+   #contact p.lead { font: var(--weight-light) 16px/30px var(--font-body); }
 
    /* footer
    ------------------------------------------------------------------------ */
@@ -274,7 +274,7 @@
       margin: 0 auto 24px auto;
    }
    header .banner-text .banner-text-lead {
-      font: 14px/1.9em var(--font-regular);
+      font: var(--weight-regular) 14px/1.9em var(--font-body);
       width: 90%;
    }
   
