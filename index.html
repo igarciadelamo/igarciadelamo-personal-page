@@ -20,7 +20,6 @@
    <link rel="stylesheet" href="css/default.css">
 	<link rel="stylesheet" href="css/layout.css">
    <link rel="stylesheet" href="css/media-queries.css">
-   <link rel="stylesheet" href="css/magnific-popup.css">
    <link rel="stylesheet" href="css/print.css" media="print">
 
    <!-- Sharing and Search
@@ -382,7 +381,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-01">
+                     <a href="#modal-01" aria-haspopup="dialog">
                         <div class="thumb">
                            <picture>
                               <source type="image/avif" srcset="images/portfolio/txoka.avif">
@@ -404,7 +403,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-02">
+                     <a href="#modal-02" aria-haspopup="dialog">
                         <div class="thumb">
                            <picture>
                               <source type="image/avif" srcset="images/portfolio/misdatos.avif">
@@ -426,7 +425,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-03">
+                     <a href="#modal-03" aria-haspopup="dialog">
                         <div class="thumb">
                            <picture>
                               <source type="image/avif" srcset="images/portfolio/bird.avif">
@@ -448,7 +447,7 @@
                <div class="columns portfolio-item">
                   <div class="item-wrap">
 
-                     <a href="#modal-04">
+                     <a href="#modal-04" aria-haspopup="dialog">
                         <div class="thumb">
                            <picture>
                               <source type="image/avif" srcset="images/portfolio/cupido.avif">
@@ -475,7 +474,7 @@
          <!-- Modal Popup
 	      --------------------------------------------------------------- -->
 
-         <div id="modal-01" class="popup-modal mfp-hide">
+         <dialog id="modal-01" class="popup-modal" aria-labelledby="modal-01-title">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/modal-txoka.avif">
@@ -484,7 +483,7 @@
 		      </picture>
 
 		      <div class="description-box">
-			      <h3>Txoka</h3>
+			      <h3 id="modal-01-title">Txoka</h3>
 			      <p>In production on Google Play. Android app that shares your contact card phone to phone over NFC. No account, no ads and no internet permission: everything stays on your phone.</p>
                <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Android, Kotlin, NFC</span>
 		      </div>
@@ -495,9 +494,9 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-01 End -->
+	      </dialog><!-- modal-01 End -->
 
-         <div id="modal-02" class="popup-modal mfp-hide">
+         <dialog id="modal-02" class="popup-modal" aria-labelledby="modal-02-title">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/modal-misdatos.avif">
@@ -506,7 +505,7 @@
 		      </picture>
 
 		      <div class="description-box">
-			      <h3>My Data</h3>
+			      <h3 id="modal-02-title">My Data</h3>
 			      <p><del>In production.</del> Discontinued. Android application to manage private information. All your data will be stored encrypted in the database of your device so you are the only one who can access them. Keep your private information secure!</p>
                <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Security, Android</span>
 		      </div>
@@ -516,9 +515,9 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-02 End -->
+	      </dialog><!-- modal-02 End -->
 
-         <div id="modal-03" class="popup-modal mfp-hide">
+         <dialog id="modal-03" class="popup-modal" aria-labelledby="modal-03-title">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/modal-bird.avif">
@@ -527,7 +526,7 @@
 		      </picture>
 
 		      <div class="description-box">
-			      <h3>Twitbot for Reminders</h3>
+			      <h3 id="modal-03-title">Twitbot for Reminders</h3>
 			      <p>In production. Twitbot written in Python in order to twit preconfigured reminders. It allowed me to use Python in a personal project and the Twitter API.</p>
                <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Twitter, Bot, Python</span>
 		      </div>
@@ -537,9 +536,9 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-03 End -->
+	      </dialog><!-- modal-03 End -->
 
-         <div id="modal-04" class="popup-modal mfp-hide">
+         <dialog id="modal-04" class="popup-modal" aria-labelledby="modal-04-title">
 
 		      <picture>
 		         <source type="image/avif" srcset="images/portfolio/model-cupido.avif">
@@ -548,7 +547,7 @@
 		      </picture>
 
 		      <div class="description-box">
-			      <h3>EsCupidoBot</h3>
+			      <h3 id="modal-04-title">EsCupidoBot</h3>
 			      <p>In production. Telegram Bot written in Python in order to be able to send and receive anonymous messages for Valentine's Day</p>
                <span class="categories"><i class="fa fa-tag" aria-hidden="true"></i>Telegram, Bot, Python</span>
 		      </div>
@@ -558,7 +557,7 @@
 		         <button type="button" class="popup-modal-dismiss">Close</button>
             </div>
 
-	      </div><!-- modal-04 End -->
+	      </dialog><!-- modal-04 End -->
 
 
       </div> <!-- row End -->
@@ -618,8 +617,6 @@
 
    <!-- Java Script
    ================================================== -->
-   <script src="js/jquery-3.7.1.min.js"></script>
-   <script src="js/magnific-popup.js"></script>
    <script src="js/init.js"></script>
 
 </body>
