@@ -29,7 +29,6 @@ jobs:
           args: >-
             --no-progress
             --accept 200,206,429
-            --exclude-mail
             --exclude 'linkedin.com'
             --exclude 'twitter.com'
             index.html
